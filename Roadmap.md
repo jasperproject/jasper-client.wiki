@@ -27,7 +27,7 @@ The current Jasper software is considered to be v1.0. This document outlines the
 
 ## Version 2.0
 ### Additional Features
-- - [ ] **Configurable audio engine / doing transcription in a separate threa** (Issue #247)
+- - [ ] **Configurable audio engine / doing transcription in a separate thread** (Issue #247)
   - Assigned to: @Holzhaus
   - Status: **in-review**
 - - [ ] **Plugin architecture** (Issue #130)
