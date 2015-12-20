@@ -27,21 +27,21 @@ The current Jasper software is considered to be v1.0. This document outlines the
 
 ## Version 2.0
 ### Additional Features
-- - [ ] **Configurable audio engine / doing transcription in a separate thread** (Issue #247)
+- - [ ] **Configurable audio engine / doing transcription in a separate thread** (Issue [#247](https://github.com/jasperproject/jasper-client/pull/247))
   - Assigned to: @Holzhaus
   - Status: **in-review**
-- - [ ] **Plugin architecture** (Issue #130)
+- - [ ] **Plugin architecture** (Issue [#130](https://github.com/jasperproject/jasper-client/issues/130))
   - Goal: _Break Jasper down into a number of plugin types (e.g., input-handling modules, TTS engines, etc.) and provide an interface for adding new plugins._
   - Assigned to: @Holzhaus
   - Status: **Sample Implementation** (available [here](https://github.com/Holzhaus/jasper-client/compare/plugin-manager))
-- - [ ] **Configuration module** (Issue #128)
+- - [ ] **Configuration module** (Issue [#128](https://github.com/jasperproject/jasper-client/pull/128))
   - Goal: _Create a more mature system for handling configuration, both across jasper-client and for specific modules._
   - Assigned to: @Holzhaus
   - Status: **in-review**
-- - [ ] **Multi-lingual support** (Issue #134)
+- - [ ] **Multi-lingual support** (Issue [#134](https://github.com/jasperproject/jasper-client/issues/134))
   - Goal: _Make it easy to perform translation in a variety of languages and write modules that are either non-English or language agnostic._
   - Assigned to: @Holzhaus
-- - [ ] **Better system for sharing modules** (Issue #163)
+- - [ ] **Better system for sharing modules** (Issue [#163](https://github.com/jasperproject/jasper-client/issues/163))
   - Goal: _Make it easy to share modules throughout the community, potentially by hosting them in a separate repository._
   - Assigned to: @crm416
 
